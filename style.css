@@ -21,7 +21,7 @@ body {
     box-sizing: border-box;
     height: 70px;
     font-size: 2.3rem;
-    text-align: center;
+    text-align: right;  /* TEXT ON RIGHT AGAIN */
     padding: 15px;
     border: none;
     border-radius: 10px;
@@ -30,7 +30,6 @@ body {
     color: #7dd0ff;
     box-shadow: inset 0 0 20px rgba(0, 150, 255, 0.2);
 }
-
 
 .buttons {
     display: grid;
@@ -92,6 +91,23 @@ button.active {
     margin: 0 0 10px 0;
     font-size: 1.1rem;
     text-align: center;
+}
+
+/* --- ERASE HISTORY BUTTON --- */
+#clear-history {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #004a80;
+    color: #a8d8ff;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 150, 255, 0.3);
+}
+
+#clear-history:hover {
+    background: #006bb3;
 }
 
 #history-list {

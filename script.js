@@ -2,6 +2,11 @@ const display = document.getElementById("display");
 const buttons = document.querySelectorAll("button");
 const historyList = document.getElementById("history-list");
 
+// Add History Clear Function
+document.getElementById("clear-history").addEventListener("click", () => {
+    historyList.innerHTML = "";
+});
+
 function append(value) {
     display.value += value;
 }
@@ -23,7 +28,7 @@ function calculate() {
     }
 }
 
-// Add mouse click animation + action
+// Mouse button actions
 buttons.forEach(btn => {
     btn.addEventListener("click", () => {
         animateButton(btn);
@@ -70,14 +75,12 @@ function animateButton(btn) {
     setTimeout(() => btn.classList.remove("active"), 150);
 }
 
-/* ------- HISTORY SYSTEM ------- */
-
+// Add item to history
 function addToHistory(expression, result) {
     const item = document.createElement("div");
     item.className = "history-item";
     item.textContent = `${expression} = ${result}`;
 
-    // Load back into display when clicked
     item.addEventListener("click", () => {
         display.value = result;
     });
